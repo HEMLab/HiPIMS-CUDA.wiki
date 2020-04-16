@@ -1,3 +1,5 @@
+# Major version history
+
 | Data      | Version | Milestone                                                    | Leading people           |
 | --------- | ------- | ------------------------------------------------------------ | ------------------------ |
 | Apr 2020  | 1.0     | First Public Release of hipims-cuda                          | Xilin Xia, Xiaodong Ming |
@@ -12,6 +14,8 @@
 | Oct 2013  | 0.3     | CUDA implementation of the original version (CUFLOOD)        | Reza Amouzgar            |
 | Sep 2012  | 0.2     | OpenCL implementation of the original version (hipims-ocl)   | Luke Smith               |
 | 2008      | 0.1     | Original version in Fortran (NewChan-Flood)                  | Qiuhua Liang             |
+
+# Genealogy of hipims
 
 
 
