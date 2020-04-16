@@ -17,5 +17,5 @@
 
 # Genealogy of hipims
 
-[[/images/hipims_genealogy.png|Genealogy]]
+[[/images/hipims_genealogy_new.png|Genealogy]]
 
